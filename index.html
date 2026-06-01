@@ -1,0 +1,145 @@
+git remote add origin https://github.com/gilberto1234y/pagina-filosofia.git
+ git branch -M main 
+git push -u origin main
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Página Alternativa</title>
+
+    <style>
+        body{
+            background: radial-gradient(circle, #f0f8ff, #dceefc);
+            color:#222;
+            font-family:'Verdana', sans-serif;
+            margin:0;
+            padding:0;
+        }
+
+        header{
+            background-color:#004466;
+            color:white;
+            padding:25px;
+            text-align:center;
+            border-bottom:5px solid #0099cc;
+        }
+
+        header h1{
+            font-size:40px;
+            margin:0;
+            text-transform:uppercase;
+            letter-spacing:2px;
+        }
+
+        .contenido{
+            padding:30px;
+            max-width:900px;
+            margin:auto;
+        }
+
+        h2{
+            color:#cc6600;
+            margin-top:30px;
+            border-left:6px solid #cc6600;
+            padding-left:10px;
+        }
+
+        p{
+            font-size:18px;
+            line-height:1.7;
+            margin:15px 0;
+        }
+
+        .tarjeta{
+            background:#ffffff;
+            border-radius:10px;
+            box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+            padding:20px;
+            margin:20px 0;
+        }
+
+        img{
+            width:250px;
+            border-radius:50%;
+            margin:10px;
+            transition:filter 0.3s;
+        }
+
+        img:hover{
+            filter:brightness(1.2);
+        }
+
+        iframe{
+            width:320px;
+            height:200px;
+            margin:10px;
+            border:3px solid #004466;
+            border-radius:10px;
+        }
+
+        footer{
+            background:#004466;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:40px;
+        }
+
+        a{
+            color:#ffcc00;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        a:hover{
+            text-decoration:underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Gilberto Riojas Avalos #34</h1>
+    <p>Grupo 603 - COBAT 01</p>
+</header>
+
+<div class="contenido">
+
+    <div class="tarjeta">
+        <p>
+            Soy estudiante del COBAT 01 cursando el 6to semestre en la capacitación de TICS,
+            turno matutino semestre 2026-A.
+        </p>
+    </div>
+
+    <h2>¿Qué es la filosofía?</h2>
+    <p>
+        La filosofía es una disciplina que se ocupa de una serie de problemas teóricos y prácticos a través de la crítica, la reflexión, la interpretación textual y elejercicio de la razón en todas sus formas.
+    </p>
+
+    <h2>Imágenes</h2>
+    <div class="tarjeta">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Socrates.png" alt="Sócrates">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Plato_Pio-Clemetino_Inv305.jpg" alt="Platón">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Aristotle_Altemps_Inv8575.jpg" alt="Aristóteles">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Raphael_School_of_Athens.jpg" alt="La Escuela de Atenas">
+    </div>
+
+    <h2>Videos</h2>
+    <div class="tarjeta">
+        <iframe src="https://www.youtube.com/embed/1A_CAkYt3GY" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/5MgBikgcWnY?autoplay=0" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/w7Q7bRjzH0Q" allowfullscreen></iframe>
+    </div>
+
+</div>
+
+<footer>
+    <p><a href="#top">Ir arriba</a> | <a href="index.html">Regresar</a></p>
+</footer>
+
+</body>
+</html>
